@@ -1,5 +1,7 @@
 # PlaybookFlow — Interactive SOP & Playbook Runner (Works with Whop)
 
+**Live Interactive Demo:** https://playbookflow.vercel.app/discover
+
 Turn messy Notion links, Google Docs, and static PDFs into **interactive, trackable step-by-step playbooks** directly inside your community hub.
 
 Built by **KrisFal Tools** with Next.js App Router, `@whop/sdk`, Tailwind CSS, and Neon Postgres — designed with a **Zero-PII** architecture (only anonymous platform user IDs and step completion flags are stored).
