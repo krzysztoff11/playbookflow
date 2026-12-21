@@ -1,0 +1,29 @@
+{
+  "title": "Cohort & Coaching Week-1 Activation",
+  "subtitle": "Get every cohort student to their first measurable result in 7 days.",
+  "category": "Coaching",
+  "sequentialLock": true,
+  "steps": [
+    {
+      "phase": "Phase 1: Kickoff",
+      "title": "Define your 90-Day North Star metric",
+      "description": "Write one concrete, measurable goal you will track every Friday during this cohort.",
+      "estimatedMinutes": 10,
+      "required": true
+    },
+    {
+      "phase": "Phase 1: Kickoff",
+      "title": "Book your 1:1 Baseline Strategy Check-in",
+      "description": "Reserve your onboarding slot so your coach can review your starting point.",
+      "estimatedMinutes": 5,
+      "required": true
+    },
+    {
+      "phase": "Phase 2: First Execution",
+      "title": "Publish Assignment #1 for peer review",
+      "description": "Submit your draft before Thursday 18:00 so it gets reviewed during Friday Office Hours.",
+      "estimatedMinutes": 45,
+      "required": true
+    }
+  ]
+}

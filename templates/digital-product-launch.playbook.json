@@ -1,0 +1,36 @@
+{
+  "title": "Digital Product Launch Sprint",
+  "subtitle": "From offer validation to launch-week conversions without missing a detail.",
+  "category": "Launch",
+  "sequentialLock": false,
+  "steps": [
+    {
+      "phase": "Phase 1: Pre-Launch",
+      "title": "Finalize offer positioning & pricing tiers",
+      "description": "Define core promise, target outcome, guarantee, and Free vs Pro feature split.",
+      "estimatedMinutes": 20,
+      "required": true
+    },
+    {
+      "phase": "Phase 1: Pre-Launch",
+      "title": "Test checkout & webhook delivery end-to-end",
+      "description": "Run a test checkout and confirm instant access provisioning and confirmation emails.",
+      "estimatedMinutes": 15,
+      "required": true
+    },
+    {
+      "phase": "Phase 2: Distribution",
+      "title": "Publish launch thread + 90-second demo walkthrough",
+      "description": "Record a crisp screen demo showing the 'aha!' moment and publish across core channels.",
+      "estimatedMinutes": 30,
+      "required": true
+    },
+    {
+      "phase": "Phase 2: Distribution",
+      "title": "Collect first 3 member wins & testimonials",
+      "description": "Follow up with early adopters 72 hours after onboarding to capture specific results.",
+      "estimatedMinutes": 15,
+      "required": false
+    }
+  ]
+}

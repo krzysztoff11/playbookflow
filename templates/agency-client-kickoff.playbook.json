@@ -1,0 +1,36 @@
+{
+  "title": "Agency Client Kickoff SOP",
+  "subtitle": "Standardized zero-friction onboarding for retainer clients.",
+  "category": "Agency Operations",
+  "sequentialLock": true,
+  "steps": [
+    {
+      "phase": "Phase 1: Access & Assets",
+      "title": "Submit Brand Kit & Visual Guidelines",
+      "description": "Upload logos, typography, color codes, and approved product screenshots.",
+      "estimatedMinutes": 10,
+      "required": true
+    },
+    {
+      "phase": "Phase 1: Access & Assets",
+      "title": "Grant Analytics & Ad Account Permissions",
+      "description": "Add our agency Business Manager ID as partner so we can run the technical audit.",
+      "estimatedMinutes": 8,
+      "required": true
+    },
+    {
+      "phase": "Phase 2: Strategy Alignment",
+      "title": "Approve the 30-Day Execution Roadmap",
+      "description": "Review deliverables, KPIs, and target launch dates before production starts.",
+      "estimatedMinutes": 15,
+      "required": true
+    },
+    {
+      "phase": "Phase 3: Launch Readiness",
+      "title": "Sign off on QA Checklist & Go Live",
+      "description": "Confirm tracking pixels, landing page copy, and conversion events are verified.",
+      "estimatedMinutes": 12,
+      "required": true
+    }
+  ]
+}

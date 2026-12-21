@@ -1,0 +1,21 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local env & local fallback db
+.env
+.env*.local
+.playbookflow-local.json
+
+# debug
+npm-debug.log*
+*.tsbuildinfo
+next-env.d.ts

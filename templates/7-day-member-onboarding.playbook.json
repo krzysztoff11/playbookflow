@@ -1,0 +1,43 @@
+{
+  "title": "7-Day New Member Quickstart",
+  "subtitle": "Turn new members into active, retained advocates in their first week.",
+  "category": "Onboarding",
+  "sequentialLock": false,
+  "steps": [
+    {
+      "phase": "Phase 1: Day 1 Setup",
+      "title": "Watch the 3-minute Welcome Orientation",
+      "description": "Learn how this community works, where to ask questions, and how to get your first win within 48 hours.",
+      "estimatedMinutes": 3,
+      "required": true
+    },
+    {
+      "phase": "Phase 1: Day 1 Setup",
+      "title": "Post your 2-line goal in #introductions",
+      "description": "Share your current baseline and the #1 outcome you want in the next 30 days.",
+      "estimatedMinutes": 5,
+      "required": true
+    },
+    {
+      "phase": "Phase 2: First Quick Win",
+      "title": "Complete the Baseline Audit worksheet",
+      "description": "Score your current setup across 5 core pillars to identify your highest-leverage bottleneck.",
+      "estimatedMinutes": 15,
+      "required": true
+    },
+    {
+      "phase": "Phase 2: First Quick Win",
+      "title": "Ship Milestone #1 and share proof",
+      "description": "Execute the core Day-3 action item and drop a screenshot in the wins channel for feedback.",
+      "estimatedMinutes": 25,
+      "required": true
+    },
+    {
+      "phase": "Phase 3: Momentum & Habit",
+      "title": "Lock in your weekly accountability rhythm",
+      "description": "Pick your fixed 60-minute weekly implementation block and commit to your first Friday check-in.",
+      "estimatedMinutes": 10,
+      "required": true
+    }
+  ]
+}
